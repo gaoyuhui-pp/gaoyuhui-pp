@@ -9,22 +9,8 @@
       <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.10" />
       <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="traj-grad-light" x1="532" y1="154" x2="848" y2="76" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6D28D9" />
-      <stop offset="50%" stop-color="#7C3AED" />
-      <stop offset="100%" stop-color="#8B5CF6" />
-    </linearGradient>
-    <linearGradient id="grid-fade-light" x1="495" y1="0" x2="868" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A" stop-opacity="0" />
-      <stop offset="22%" stop-color="#0F172A" stop-opacity="0.06" />
-      <stop offset="85%" stop-color="#0F172A" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
-    </linearGradient>
     <clipPath id="card-clip-light">
       <rect x="0.5" y="0.5" width="899" height="209" rx="12" />
-    </clipPath>
-    <clipPath id="viz-clip-light">
-      <rect x="495" y="24" width="373" height="156" rx="8" />
     </clipPath>
   </defs>
 
@@ -35,84 +21,46 @@
 
     <!-- Left column (strictly within x <= 460) -->
     <circle cx="48" cy="40" r="3.5" fill="#7C3AED" />
-    <text x="60" y="44" fill="#6D28D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">AUTONOMOUS DRIVING · PLANNING · AI</text>
+    <text x="60" y="44" fill="#6D28D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">AI · VIBE CODING · INDIE BUILDER</text>
 
     <text x="44" y="96" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700">高宇辉</text>
     <text x="162" y="96" fill="#656D76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500">@gaoyuhui-pp</text>
 
-    <text x="44" y="128" fill="#424A53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="400">自动驾驶算法工程师 · 专注运动规划、控制与 AI 工程落地</text>
+    <text x="44" y="128" fill="#424A53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="400">自动驾驶算法工程师 → 个人开发者 · 用 AI 探索 Vibe Coding</text>
 
-    <!-- Skill pills -->
+    <!-- Skill / focus pills -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">
-      <rect x="44" y="152" width="52" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
-      <text x="70" y="168" fill="#1E293B" text-anchor="middle">C++</text>
+      <rect x="44" y="152" width="98" height="24" rx="6" fill="#F3E8FF" stroke="#D8B4FE" stroke-width="1" />
+      <text x="93" y="168" fill="#6D28D9" text-anchor="middle">Vibe Coding</text>
 
-      <rect x="104" y="152" width="68" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
-      <text x="138" y="168" fill="#1E293B" text-anchor="middle">Python</text>
+      <rect x="150" y="152" width="42" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+      <text x="171" y="168" fill="#1E293B" text-anchor="middle">AI</text>
 
-      <rect x="180" y="152" width="124" height="24" rx="6" fill="#F3E8FF" stroke="#D8B4FE" stroke-width="1" />
-      <text x="242" y="168" fill="#6D28D9" text-anchor="middle">Motion Planning</text>
+      <rect x="200" y="152" width="112" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+      <text x="256" y="168" fill="#1E293B" text-anchor="middle">Indie Builder</text>
 
-      <rect x="312" y="152" width="40" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
-      <text x="332" y="168" fill="#1E293B" text-anchor="middle">AI</text>
+      <rect x="320" y="152" width="104" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+      <text x="372" y="168" fill="#1E293B" text-anchor="middle">C++ / Python</text>
     </g>
 
-    <!-- Right motion planning visual -->
-    <g clip-path="url(#viz-clip-light)">
-      <!-- Subtle coordinate grid (30px spacing) -->
-      <g stroke="url(#grid-fade-light)" stroke-width="1">
-        <line x1="510" y1="24" x2="510" y2="180" />
-        <line x1="540" y1="24" x2="540" y2="180" />
-        <line x1="570" y1="24" x2="570" y2="180" />
-        <line x1="600" y1="24" x2="600" y2="180" />
-        <line x1="630" y1="24" x2="630" y2="180" />
-        <line x1="660" y1="24" x2="660" y2="180" />
-        <line x1="690" y1="24" x2="690" y2="180" />
-        <line x1="720" y1="24" x2="720" y2="180" />
-        <line x1="750" y1="24" x2="750" y2="180" />
-        <line x1="780" y1="24" x2="780" y2="180" />
-        <line x1="810" y1="24" x2="810" y2="180" />
-        <line x1="840" y1="24" x2="840" y2="180" />
+    <!-- Right Vibe Coding terminal card -->
+    <rect x="512" y="30" width="348" height="136" rx="10" fill="#FFFFFF" stroke="#D8DEE4" stroke-width="1" />
+    <line x1="512" y1="54" x2="860" y2="54" stroke="#E5E7EB" stroke-width="1" />
+    <circle cx="528" cy="42" r="3" fill="#CBD5E1" />
+    <circle cx="540" cy="42" r="3" fill="#CBD5E1" />
+    <circle cx="552" cy="42" r="3" fill="#CBD5E1" />
+    <text x="846" y="45" fill="#94A3B8" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">vibe.session</text>
 
-        <line x1="495" y1="44" x2="868" y2="44" />
-        <line x1="495" y1="74" x2="868" y2="74" />
-        <line x1="495" y1="104" x2="868" y2="104" />
-        <line x1="495" y1="134" x2="868" y2="134" />
-        <line x1="495" y1="164" x2="868" y2="164" />
-      </g>
-
-      <!-- Lane boundaries & center divider -->
-      <path d="M 498 48 C 610 48, 720 44, 866 44" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="5 5" />
-      <path d="M 498 115 C 615 115, 720 113, 866 113" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="3 6" />
-      <path d="M 498 176 C 610 176, 720 174, 866 174" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="5 5" />
-
-      <!-- Obstacle box on lower lane -->
-      <rect x="638" y="138" width="44" height="22" rx="4" fill="#E2E8F0" fill-opacity="0.55" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 3" />
-
-      <!-- Candidate trajectories -->
-      <path d="M 532 154 C 578 154, 602 154, 632 152" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.1" stroke-dasharray="3 3" />
-      <path d="M 532 154 C 605 154, 646 118, 848 118" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1.1" />
-      <path d="M 532 154 C 602 154, 645 96, 848 96" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.2" />
-      <path d="M 532 154 C 618 154, 668 60, 848 60" stroke="#8B5CF6" stroke-opacity="0.24" stroke-width="1.2" />
-
-      <!-- Optimal smooth avoidance trajectory (glow + crisp stroke) -->
-      <path d="M 532 154 C 608 154, 650 76, 848 76" stroke="#8B5CF6" stroke-opacity="0.16" stroke-width="8" stroke-linecap="round" />
-      <path d="M 532 154 C 608 154, 650 76, 848 76" stroke="url(#traj-grad-light)" stroke-width="2.4" stroke-linecap="round" />
-
-      <!-- Ego node (double ring) -->
-      <circle cx="532" cy="154" r="8" fill="#7C3AED" fill-opacity="0.14" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.2" />
-      <circle cx="532" cy="154" r="4" fill="#6D28D9" />
-
-      <!-- Intermediate waypoint dots -->
-      <circle cx="630" cy="115" r="2.5" fill="#7C3AED" fill-opacity="0.85" />
-      <circle cx="740" cy="80" r="2.5" fill="#7C3AED" fill-opacity="0.85" />
-
-      <!-- Target ring -->
-      <circle cx="848" cy="76" r="5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8" />
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      <text x="530" y="78" fill="#7C3AED">❯<tspan fill="#1E293B"> vibe "build something useful"</tspan></text>
+      <text x="530" y="100" fill="#8B5CF6">◆<tspan fill="#64748B"> scoping idea &amp; workflow...</tspan></text>
+      <text x="530" y="122" fill="#059669">✓<tspan fill="#334155"> prototype shipped</tspan></text>
+      <text x="530" y="144" fill="#7C3AED">❯<tspan fill="#6D28D9"> transitioning → indie developer</tspan></text>
+      <rect x="764" y="134" width="6" height="12" rx="1" fill="#7C3AED" fill-opacity="0.85" />
     </g>
 
     <!-- Bottom-right subtle mono caption -->
-    <text x="860" y="188" fill="#656D76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">TRAJECTORY · JERK-OPTIMAL</text>
+    <text x="860" y="188" fill="#656D76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">IDEA · VIBE CODING · SHIP</text>
   </g>
 
   <!-- Outer border -->
